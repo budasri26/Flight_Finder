@@ -16,7 +16,7 @@ It demonstrates full-stack development skills by building a *real-world flight b
 ## 👨‍💻 Developed By
 
 - *Name*: Pavithra Mekala
-- *GitHub*: [Pavithra Mekala](https://github.com/Pavithra734)
+- *GitHub*: [Budasri Malreddy](https://github.com/Pavithra734)
 - *Email*: pavithramekala017@gmail.com
 - *Status*: B.Tech Student
 ---
