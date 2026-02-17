@@ -14,11 +14,15 @@ It demonstrates full-stack development skills by building a *real-world flight b
 ---
 
 ## 👨‍💻 Developed By
-
-- *Name*: Pavithra Mekala
-- *GitHub*: [Budasri Malreddy](https://github.com/Pavithra734)
-- *Email*: pavithramekala017@gmail.com
+- *Name*: Malreddy Budasri
+- *GitHub*: [Budasri Malreddy](https://github.com/budasri26)
+- *Email*: budasri2608@gmail.com
 - *Status*: B.Tech Student
+- *Name*: Mudamala Prathyusha
+- *GitHub*: [Mudamala Prathyusha](https://github.com/Prathyusha1930)
+- *Email*: mudamalaprathyusha@gmail.com
+- *Status*: B.Tech Student
+
 ---
 
 ## Demo Video
